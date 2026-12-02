@@ -6,7 +6,7 @@ draft: false
 tags: ["hacker-news", "roundup", "ai", "tech"]
 ---
 
-160 stories cleared 200 points in a full scan of all 500 ranked ids at 13:00 PST. 133 of them were already on yesterday's page, and the top three moved by 3, 2 and 2 points — that is what a frozen ranking looks like. 26 are new.
+160 stories cleared 200 points in a full scan of all 500 ranked ids at 13:00 PST. 133 of them were already covered by the last four roundups, and the top three moved by 3, 2 and 2 points — that is what a frozen ranking looks like. 26 are new, across 27 submissions, since Google filed CellGemma twice.
 
 The strange thing is that the freeze and the explosion happened on the same page. Amazon's open-weights coding model went 377 → 1,766 overnight. ty went 261 → 706. Michael Caine's obituary went 216 → 737. The rankings suddenly released stories they had been holding, which is what happens when a day's arrivals push the decay curve around. What's actually new is a single argument in three parts (the NSA, Scott Aaronson, Cloudflare all filed on quantum), a 10,100-repository takedown campaign, and a strong signal that a lot of developers have quietly got worse at their jobs.
 
