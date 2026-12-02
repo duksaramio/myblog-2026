@@ -1529,5 +1529,24 @@
     "backdropColor": "linear-gradient(135deg, #2f4a3f 0%, #16302b 50%, #0a1418 100%)",
     "externalUrl": "https://www.amazon.com/dp/0393541150",
     "coverUrl": "https://covers.openlibrary.org/b/isbn/0393541150-L.jpg"
+  },
+  {
+    "id": "building-llm-applications-with-dspy",
+    "title": "Building LLM Applications with DSPy: Replacing manual prompts with systematic optimization",
+    "type": "book",
+    "status": "reading",
+    "releaseYear": 2026,
+    "creator": "Serj Smorodinsky and Brett Kennedy",
+    "rating": 0,
+    "review": "",
+    "watchDate": "2026-12-01",
+    "genres": [
+      "AI",
+      "NLP",
+      "Prompt Engineering"
+    ],
+    "backdropColor": "linear-gradient(135deg, #33525c 0%, #1d3540 50%, #0a1418 100%)",
+    "externalUrl": "https://www.amazon.com/dp/1633435016",
+    "coverUrl": "https://m.media-amazon.com/images/I/7157UO5p4cL._SL1500_.jpg"
   }
 ]
