@@ -281,6 +281,7 @@ Acrobat Pro 2020 영구 라이선스가 활성화를 멈췄고, Adobe 지원팀�
 - **Ask HN: 누구 채용하나요? (2026년 12월)** ([224 points](https://news.ycombinator.com/item?id=50716606), 239 comments) — 매달 올라오는 스레드이고, 시장이 실제로 원하는 것을 보여주는 단일 신호로는 여전히 최고다. 이번 달 최상위 댓글은 유난히 노골적이다.
 - **Fortnite가 Proton으로 리눅스에서 돌아간다** ([220 points](https://twitter.com/FortniteStatus/status/2128130519758234032), 185 comments) — Epic 상태 계정이 공식화했다. 링크가 트윗이라 자바스크립트 없이는 안 열린다. 스레드의 가치는 안티치트 논의인데, 그게 8년 동안 이걸 막아온 것이다.
 - **Show HN: 부품으로 한자 배우기** ([209 points](https://p.migdal.pl/kanly/), 82 comments) — 부품 분해로 한자를 공부하는 접근. 작고 집중돼 있고, 실제 학습자들의 댓글이 사이트보다 유용하다.
+- **NSA가 왜 서두르라고 하는가** ([222 points](https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/), 137 comments, [HN](https://news.ycombinator.com/item?id=50739205)) — 발소르다의 해석에 맞서는 쪽. 이 권고문의 독자는 군 통신 장비를 수십 년씩 굴리는 사람들이고, 그들에게 "더 빨리 움직여라"는 위협 평가가 아니라 조달 지시다. 기술 스레드들이 건너뛰는 논점도 짚는다. AI 보조 수학이 경도 가정의 약점을 계속 찾아낼 거라면, 가치는 알고리즘을 장애 없이 다시 바꿀 수 있는 능력에 있다.
 
 ## 여전히 페이지에 남은 것들
 
