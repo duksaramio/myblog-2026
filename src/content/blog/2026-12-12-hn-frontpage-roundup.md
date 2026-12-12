@@ -6,19 +6,9 @@ draft: false
 tags: ["hacker-news", "roundup", "ai", "tech"]
 ---
 
-182 of the 500 ranked ids cleared 200 points at 13:00 PST. 149 of them already appear somewhere in this archive. 33 did not — and one of those 33 is a second submission of yesterday's GPT-6.3 Astra launch, so 32 stories are genuinely new today. A date sweep over the last 42 hours found one more at 400 points that had already fallen out of the ranked window; it is written up below.
+182 of the 500 ranked ids cleared 200 points at 13:00 PST. 149 of them already appear somewhere in this archive. Of the 33 that did not, one is a second submission of yesterday's GPT-6.3 Astra launch and one is a repeat whose HN submission changed its stored URL — the Danish network Theta, covered here on 10 December under a different link — so 31 stories are genuinely new today. A date sweep over the last 42 hours found one more at 400 points that had already fallen out of the ranked window; it is written up below.
 
-Two spines hold the page together. The first is the open-weight fight, which grew overnight rather than fading: yesterday's TRACE Act post went 1,584 → 2,069, the archive project went 757 → 976, and a second submission of the same argument landed at 966. The second is mathematics, and it is the day's most mispriced story by an order of magnitude. A repository containing 748 manuscripts, including claimed proofs of the abc conjecture and the extended Riemann hypothesis, is sitting at 338 points while a Danish Facebook alternative sits at 997.
-
-## New Danish social network Theta reaches 86k users in two days — 997 points
-
-**997 points** · 460 comments · [cphpost.dk](https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/) · [HN discussion](https://news.ycombinator.com/item?id=50836606)
-
-Theta is a Danish social network that launched two days before this story ran and had 86,000 users by then. The plan assumed 50,000 after two years. By Tuesday morning those users had created more than 6,500 groups. The strategy comes from Os & Data, a consultancy whose partner Mikkeline Skjerning Thomsen describes two years of prep studying why community-run groups work — including the roughly 48,000 Danish Facebook groups where locals organize football clubs, schools and scout troops.
-
-The product decision inside that number is the interesting one. Theta shipped groups first, not a feed, not influencers, not a creator economy. The thread is full of Danes explaining why that is the right wedge: in Denmark, Facebook groups are actual infrastructure. One commenter describes the start of Covid, when teachers distributed homework through Facebook groups and the algorithm decided a post containing an assignment was not worth promoting. Another, writing from the Philippines, points out that if you refuse Meta products you simply do not receive school closings, power outages or disaster alerts, because every institution posts them there. A reply notes that verification through Denmark's national digital ID means you can trust who people claim to be — that is a commenter's claim, not something the article states, but it is the kind of thing that makes a local network defensible.
-
-Now the skepticism. Eighty-six thousand users in a country of six million is 1.4% of the population, and launch-week curiosity is the cheapest traffic a social product will ever get. The only number that matters is how many of those 6,500 groups are still active in February. Groups-first also implies a business model problem: Facebook's groups exist to feed an ad machine, and Theta has no ad machine and no stated replacement. "Ten years of research" is a sales line, not evidence. But the wedge is real, and it is the one part of the Facebook empire that a startup can plausibly take, because a group is a small trusted thing and a feed is a global attention market.
+Two spines hold the page together. The first is the open-weight fight, which grew overnight rather than fading: yesterday's TRACE Act post went 1,584 → 2,069, the archive project went 757 → 976, and a second submission of the same argument landed at 966. The second is mathematics, and it is the day's most mispriced story by an order of magnitude. A repository containing 748 manuscripts, including claimed proofs of the abc conjecture and the extended Riemann hypothesis, sits at 338 points — below a three-line OpenSSH commit at 636.
 
 ## OpenSSH: "switch default key type generated to ECDSA NISTP384" — 636 points
 
@@ -233,7 +223,7 @@ The caveats that keep it from being a verdict. Claims frequency depends on who f
 
 ## Still on the page
 
-149 of the 200+ stories were already in the archive. 55 have moved by 5 points or more since they were last reported, and the top of that list is the open-weight story getting a second wind:
+149 of the 200+ stories were already in the archive. 56 have moved by 5 points or more since they were last reported:
 
 | Story | Last | Dec 12 |
 | --- | --- | --- |
@@ -243,6 +233,7 @@ The caveats that keep it from being a verdict. Claims frequency depends on who f
 | [A Statement from Cryptography Researchers](https://cryptography-letter.ai) | 248 (12-11) | 536 (+288) |
 | [Claude suspected I was removing DRM from Kindle books I own and shut itself down](https://twitter.com/jcenters/status/2131159012800626885) | 263 (12-11) | 501 (+238) |
 | [OpenFace – A permanent archive for open-source AI models](https://openface.co/) | 757 (12-11) | 976 (+219) |
+| [New Danish social network Theta reaches 86k users in two days](https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/) | 806 (12-10) | 997 (+191) |
 | [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/) | 671 (12-11) | 803 (+132) |
 | [Radius](https://earendil.com/posts/radius/) | 214 (12-11) | 312 (+98) |
 | [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) | 1,047 (12-11) | 1,136 (+89) |
@@ -293,7 +284,9 @@ The caveats that keep it from being a verdict. Claims frequency depends on who f
 | [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) | 572 (12-08) | 577 (+5) |
 | [Generic drug names come from two women in Chicago (2019)](https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html) | 287 (12-11) | 292 (+5) |
 
-Three notes on the table. GPT-6.3 Astra added 1,092 points overnight and the TRACE Act post added 485, which means yesterday's biggest stories did not peak — they compounded. The cryptography cluster moved on the artifact rather than the argument: the open letter went 248 → 536, and the Kindle DRM tweet that was a footnote in yesterday's post is now a 501-point story in its own right. And the older items have genuinely finished: GitHub Sponsors gained 21 points, the NSA advisory 9, and "Your Attention Costs $100k" 1. There is nothing left to squeeze out of last week's news.
+Four notes on the table. Theta is the top mover at +191 and it is the one row that is a dedup failure, not a story: the same item was a full section on 10 December at 806 points under a `maccus.fr` link, and HN's stored URL now points at `cphpost.dk`. A URL-only deduper reads that as a new story; the safest check is the item id, which is unchanged. The thread's best material is still about why groups-first works in Denmark, where Facebook groups are local infrastructure — one commenter's Covid story about homework assignments the algorithm declined to promote is the whole argument in one anecdote.
+
+GPT-6.3 Astra added 1,092 points overnight and the TRACE Act post added 485, which means yesterday's biggest stories did not peak — they compounded. The cryptography cluster moved on the artifact rather than the argument: the open letter went 248 → 536, and the Kindle DRM tweet that was a footnote in yesterday's post is now a 501-point story in its own right. And the older items have genuinely finished: GitHub Sponsors gained 21 points, the NSA advisory 9, and "Your Attention Costs $100k" 1. There is nothing left to squeeze out of last week's news.
 
 ## Throughline
 
