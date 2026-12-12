@@ -68,7 +68,7 @@ npm run build
 ```
 
 ## 5. Deployment
-Deploy to Cloudflare via Wrangler:
+Deploy to Cloudflare via `cf`:
 ```bash
 npm run deploy
 ```
