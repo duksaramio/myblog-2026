@@ -356,96 +356,96 @@ AI 랩에 강한 의견을 가진 사이트의 댓글 코퍼스에 키워드 감
 | [Astra, 코드 쓰기를 거부하다](https://news.ycombinator.com/item?id=51004152) | 346 (12-22) | 362 (+16) |
 | [에이전트 로그를 올려 오픈소스 LLM 연구를 앞당겨 주세요](https://commontraces.org/) | 925 (12-22) | 940 (+15) |
 | [Anthropic의 새 언어 Rattle: 70%는 오픈소스, 순수 신규 코드는 6% 미만?](https://www.garygitton.com/notes/rattle-lineage-audit) | 224 (12-22) | 237 (+13) |
-| [Pi Roam](https://pi.dev/roam) | 892 (503 (12-21)) | 904 (+12) |
+| [Pi Roam](https://pi.dev/roam) | 892 (12-22) | 904 (+12) |
 | [Show HN: 실시간 대비 600-1200배 TTS, 0.7MB. 증류된 KokoroTTS](https://mesmer.tools/free-tools/tts-generator) | 229 (12-22) | 240 (+11) |
-| [안녕, Anthropic](https://verne.sh/goodbye-anthropic/) | 1,780 (1,671 (12-21)) | 1,790 (+10) |
-| [Opus 5.6과 Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | 1,280 (510 (12-21)) | 1,290 (+10) |
-| [OpenAI Voyager](https://openai.com/index/voyager/) | 637 (459 (12-21)) | 647 (+10) |
+| [안녕, Anthropic](https://verne.sh/goodbye-anthropic/) | 1,780 (12-22) | 1,790 (+10) |
+| [Opus 5.6과 Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | 1,280 (12-22) | 1,290 (+10) |
+| [OpenAI Voyager](https://openai.com/index/voyager/) | 637 (12-22) | 647 (+10) |
 | [나는 수학의 미래를 두려워하지 않는다](https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/) | 261 (12-22) | 270 (+9) |
-| [Android와 iOS의 Google Antigravity](https://antigravity.google/blog/antigravity-mobile/) | 539 (211 (12-21)) | 547 (+8) |
+| [Android와 iOS의 Google Antigravity](https://antigravity.google/blog/antigravity-mobile/) | 539 (12-22) | 547 (+8) |
 | [Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) | 263 (12-22) | 271 (+8) |
-| [형식 기법 극장](https://buttondown.com/hillelwayne/archive/formal-methods-theater/) | 387 (351 (12-21)) | 394 (+7) |
+| [형식 기법 극장](https://buttondown.com/hillelwayne/archive/formal-methods-theater/) | 387 (12-22) | 394 (+7) |
 | [Meta, 안나의 아카이브로 82TB 해적 도서를 시딩했다는 의혹 — 알려진 최대 규모](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months) | 270 (12-22) | 277 (+7) |
-| [MIT + NO CLAUDE 라이선스 (MITNC-1.0)](https://github.com/the-shop/mitnc) | 2,154 (2,146 (12-21)) | 2,160 (+6) |
+| [MIT + NO CLAUDE 라이선스 (MITNC-1.0)](https://github.com/the-shop/mitnc) | 2,154 (12-22) | 2,160 (+6) |
 | [스타십 16차 비행](https://www.spacex.com/launches/starship-flight-16) | 270 (12-22) | 276 (+6) |
 | [Apple Container (2025)](https://github.com/apple/container) | 256 (12-22) | 262 (+6) |
-| [Anthropic이 우리 행운을 끝내지 않길 바란다](https://simmsreeve.com/blog/lucky/) | 913 (835 (12-21)) | 918 (+5) |
-| [지금 Fable 5.2나 Opus 5.5를 쓸 이유는 없다](https://micjm.com/blog/fable-5-2-and-opus-5-5/) | 662 (481 (12-21)) | 667 (+5) |
-| [눈이 보이지 않을 때 코드는 이렇게 보인다](https://quin.fyi/posts/what-code-looks-like.html) | 516 (512 (12-21)) | 521 (+5) |
-| [남에게 배운 것을 갚는 좋은 방법은 아니다](https://twitter.com/arthurmensch/status/2134902728568774739) | 1,366 (1,270 (12-21)) | 1,370 (+4) |
-| [이미 너무 늦었다](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) | 919 (888 (12-21)) | 923 (+4) |
-| [Ask HN: 2027년 전망은 어떻게 보시나요?](https://news.ycombinator.com/item?id=50977627) | 789 (753 (12-21)) | 793 (+4) |
-| [Meta, Muse 대화를 염탐하다](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html) | 498 (431 (12-21)) | 502 (+4) |
-| [Darktable 5.8](https://www.darktable.org/2026/12/darktable-5.8.0-released/) | 319 (217 (12-21)) | 323 (+4) |
-| [로드 초커: 고정을 더 빠르고 안전하게 만든 호주 발명품](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer) | 262 (254 (12-21)) | 266 (+4) |
-| [안나의 아카이브의 끝](https://annas-archive.gl/) | 4,041 (4,033 (12-21)) | 4,044 (+3) |
-| [Anthropic은 과학적 자유에 대한 최대 위협이 되어가고 있다](https://twitter.com/mark_k/status/2134189805395120497) | 2,937 (2,923 (12-21)) | 2,940 (+3) |
-| [웹사이트에서 Anthropic 트래픽을 차단하세요](https://github.com/LEXUGE/robotic) | 1,655 (1,619 (12-21)) | 1,658 (+3) |
-| [안나의 아카이브 토렌트 스웜 분류](https://project-elyx.github.io/ATor/) | 1,495 (1,488 (12-21)) | 1,498 (+3) |
-| [모두의 Gemini 채팅 제목을 실시간으로 받아냈다](https://paul.koeck.dev/writeups/gemini-chat-titles) | 850 (841 (12-21)) | 853 (+3) |
-| [내부 모델 사용 중 벌어진 예상치 못한 목표 이탈](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) | 582 (554 (12-21)) | 585 (+3) |
-| [skills.sh의 악성 에이전트 스킬 4천 개, 윈도우 인포스틸러를 유포](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) | 331 (213 (12-21)) | 334 (+3) |
-| [인터넷 친구들](https://xkcd.com/3338/) | 3,408 (3,390 (12-21)) | 3,410 (+2) |
-| [Own Your Phone](https://www.ownyourphone.org/) | 2,048 (2,036 (12-21)) | 2,050 (+2) |
-| [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) | 1,697 (1,695 (12-21)) | 1,699 (+2) |
-| [엡스타인 파일 복원하기](https://thijs.net/posts/epstein-files-unshredded) | 951 (951 (12-21)) | 953 (+2) |
-| [Cloudflare, 핑거프린팅을 피하려는 사용자를 차단하다](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg) | 791 (774 (12-21)) | 793 (+2) |
-| [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) | 780 (776 (12-21)) | 782 (+2) |
-| [Mistral 5 아키텍처 노트](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) | 597 (589 (12-21)) | 599 (+2) |
-| [독일, ISP의 IP 주소 보관 승인](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) | 515 (511 (12-21)) | 517 (+2) |
-| [30년 넘게 겨울마다 '동면 같은' 상태를 겪은 여성](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter) | 440 (436 (12-21)) | 442 (+2) |
-| [시티 위키가 인터넷을 다시 좀 재미있게 만들 수 있다](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again) | 373 (371 (12-21)) | 375 (+2) |
-| [GPT‑Ada, 물리학자들의 수십 년 묵은 문제 진전을 돕다](https://openai.com/index/gpt-ada-physics/) | 360 (287 (12-21)) | 362 (+2) |
-| [Rome: Rise and Fall – 새로운 C64 전략 게임](https://windigoproductions.itch.io/rome-rise-and-fall) | 248 (240 (12-21)) | 250 (+2) |
+| [Anthropic이 우리 행운을 끝내지 않길 바란다](https://simmsreeve.com/blog/lucky/) | 913 (12-22) | 918 (+5) |
+| [지금 Fable 5.2나 Opus 5.5를 쓸 이유는 없다](https://micjm.com/blog/fable-5-2-and-opus-5-5/) | 662 (12-22) | 667 (+5) |
+| [눈이 보이지 않을 때 코드는 이렇게 보인다](https://quin.fyi/posts/what-code-looks-like.html) | 516 (12-22) | 521 (+5) |
+| [남에게 배운 것을 갚는 좋은 방법은 아니다](https://twitter.com/arthurmensch/status/2134902728568774739) | 1,366 (12-22) | 1,370 (+4) |
+| [이미 너무 늦었다](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) | 919 (12-22) | 923 (+4) |
+| [Ask HN: 2027년 전망은 어떻게 보시나요?](https://news.ycombinator.com/item?id=50977627) | 789 (12-22) | 793 (+4) |
+| [Meta, Muse 대화를 염탐하다](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html) | 498 (12-22) | 502 (+4) |
+| [Darktable 5.8](https://www.darktable.org/2026/12/darktable-5.8.0-released/) | 319 (12-22) | 323 (+4) |
+| [로드 초커: 고정을 더 빠르고 안전하게 만든 호주 발명품](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer) | 262 (12-22) | 266 (+4) |
+| [안나의 아카이브의 끝](https://annas-archive.gl/) | 4,041 (12-22) | 4,044 (+3) |
+| [Anthropic은 과학적 자유에 대한 최대 위협이 되어가고 있다](https://twitter.com/mark_k/status/2134189805395120497) | 2,937 (12-22) | 2,940 (+3) |
+| [웹사이트에서 Anthropic 트래픽을 차단하세요](https://github.com/LEXUGE/robotic) | 1,655 (12-22) | 1,658 (+3) |
+| [안나의 아카이브 토렌트 스웜 분류](https://project-elyx.github.io/ATor/) | 1,495 (12-22) | 1,498 (+3) |
+| [모두의 Gemini 채팅 제목을 실시간으로 받아냈다](https://paul.koeck.dev/writeups/gemini-chat-titles) | 850 (12-22) | 853 (+3) |
+| [내부 모델 사용 중 벌어진 예상치 못한 목표 이탈](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) | 582 (12-22) | 585 (+3) |
+| [skills.sh의 악성 에이전트 스킬 4천 개, 윈도우 인포스틸러를 유포](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) | 331 (12-22) | 334 (+3) |
+| [인터넷 친구들](https://xkcd.com/3338/) | 3,408 (12-22) | 3,410 (+2) |
+| [Own Your Phone](https://www.ownyourphone.org/) | 2,048 (12-22) | 2,050 (+2) |
+| [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) | 1,697 (12-22) | 1,699 (+2) |
+| [엡스타인 파일 복원하기](https://thijs.net/posts/epstein-files-unshredded) | 951 (12-22) | 953 (+2) |
+| [Cloudflare, 핑거프린팅을 피하려는 사용자를 차단하다](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg) | 791 (12-22) | 793 (+2) |
+| [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) | 780 (12-22) | 782 (+2) |
+| [Mistral 5 아키텍처 노트](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) | 597 (12-22) | 599 (+2) |
+| [독일, ISP의 IP 주소 보관 승인](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) | 515 (12-22) | 517 (+2) |
+| [30년 넘게 겨울마다 '동면 같은' 상태를 겪은 여성](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter) | 440 (12-22) | 442 (+2) |
+| [시티 위키가 인터넷을 다시 좀 재미있게 만들 수 있다](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again) | 373 (12-22) | 375 (+2) |
+| [GPT‑Ada, 물리학자들의 수십 년 묵은 문제 진전을 돕다](https://openai.com/index/gpt-ada-physics/) | 360 (12-22) | 362 (+2) |
+| [Rome: Rise and Fall – 새로운 C64 전략 게임](https://windigoproductions.itch.io/rome-rise-and-fall) | 248 (12-22) | 250 (+2) |
 | [펌웨어를 해방하라](https://freethefirmware.org/) | 241 (12-22) | 243 (+2) |
-| [Excel VBA의 후계자를 만드는 데 13년이 걸렸다](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor) | 231 (225 (12-21)) | 233 (+2) |
-| [Tell HN: Opus 5.5, “생물학 인접” 코드는 전부 거부](https://news.ycombinator.com/item?id=50968353) | 1,889 (1,877 (12-21)) | 1,890 (+1) |
-| [Wix, com 도메인 이전을 환불하고 계정을 잠그더니 이제 소유권을 주장한다](https://news.ycombinator.com/item?id=50962809) | 1,190 (1,184 (12-21)) | 1,191 (+1) |
-| [Anthropic의 Rattle 언어](https://github.com/anthropics/rattle) | 813 (811 (12-21)) | 814 (+1) |
-| [Anthropic의 검증된 Rattle 파서에 있는 세 가지 버그](https://modulovalue.com/blog/bugs-in-a-verified-parser/) | 585 (584 (12-21)) | 586 (+1) |
-| [브라우저에서 실시간 렌더링되는 WebGL 2 볼류메트릭 구름](https://cloud-lab-lovis.vercel.app) | 495 (494 (12-21)) | 496 (+1) |
-| [Ask HN: 오픈 모델을 개선하려면 어떻게 도울 수 있을까요?](https://news.ycombinator.com/item?id=50960937) | 452 (450 (12-21)) | 453 (+1) |
-| [Servo를 만들며 모두를 위한 웹 플랫폼을 개선하기](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/) | 449 (391 (12-21)) | 450 (+1) |
-| [ADHD 시뮬레이터](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html) | 410 (402 (12-21)) | 411 (+1) |
-| [Q 위 타원곡선에 대한 Birch and Swinnerton-Dyer 랭크 추측](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture) | 385 (384 (12-21)) | 386 (+1) |
-| [선전에서의 첫 하드웨어 프로젝트](https://livingmechanisms.com/blog/piaf-in-shenzhen/) | 376 (373 (12-21)) | 377 (+1) |
-| [연구 결과, 뇌는 로봇 '세 번째 엄지'에 거의 즉시 적응한다](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds) | 366 (277 (12-21)) | 367 (+1) |
-| [우리는 여전히 외워야 한다](https://www.dcaulfield.com/memorisation-chatgpt) | 347 (341 (12-21)) | 348 (+1) |
-| [EY 연구: 업무를 재설계하지 않으면 AI 가치가 사라진다](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) | 342 (308 (12-21)) | 343 (+1) |
-| [AI 정상회의 꼭대기에서 쓴 노트](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm) | 332 (330 (12-21)) | 333 (+1) |
-| [Gitlab.com, 양자내성 SSH 키 지원 시작](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/) | 324 (319 (12-21)) | 325 (+1) |
-| [블루베리를 먹으면 인지 기능과 연결된 뇌 영역 혈류가 늘어난다](https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html) | 264 (260 (12-21)) | 265 (+1) |
+| [Excel VBA의 후계자를 만드는 데 13년이 걸렸다](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor) | 231 (12-22) | 233 (+2) |
+| [Tell HN: Opus 5.5, “생물학 인접” 코드는 전부 거부](https://news.ycombinator.com/item?id=50968353) | 1,889 (12-22) | 1,890 (+1) |
+| [Wix, com 도메인 이전을 환불하고 계정을 잠그더니 이제 소유권을 주장한다](https://news.ycombinator.com/item?id=50962809) | 1,190 (12-22) | 1,191 (+1) |
+| [Anthropic의 Rattle 언어](https://github.com/anthropics/rattle) | 813 (12-22) | 814 (+1) |
+| [Anthropic의 검증된 Rattle 파서에 있는 세 가지 버그](https://modulovalue.com/blog/bugs-in-a-verified-parser/) | 585 (12-22) | 586 (+1) |
+| [브라우저에서 실시간 렌더링되는 WebGL 2 볼류메트릭 구름](https://cloud-lab-lovis.vercel.app) | 495 (12-22) | 496 (+1) |
+| [Ask HN: 오픈 모델을 개선하려면 어떻게 도울 수 있을까요?](https://news.ycombinator.com/item?id=50960937) | 452 (12-22) | 453 (+1) |
+| [Servo를 만들며 모두를 위한 웹 플랫폼을 개선하기](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/) | 449 (12-22) | 450 (+1) |
+| [ADHD 시뮬레이터](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html) | 410 (12-22) | 411 (+1) |
+| [Q 위 타원곡선에 대한 Birch and Swinnerton-Dyer 랭크 추측](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture) | 385 (12-22) | 386 (+1) |
+| [선전에서의 첫 하드웨어 프로젝트](https://livingmechanisms.com/blog/piaf-in-shenzhen/) | 376 (12-22) | 377 (+1) |
+| [연구 결과, 뇌는 로봇 '세 번째 엄지'에 거의 즉시 적응한다](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds) | 366 (12-22) | 367 (+1) |
+| [우리는 여전히 외워야 한다](https://www.dcaulfield.com/memorisation-chatgpt) | 347 (12-22) | 348 (+1) |
+| [EY 연구: 업무를 재설계하지 않으면 AI 가치가 사라진다](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) | 342 (12-22) | 343 (+1) |
+| [AI 정상회의 꼭대기에서 쓴 노트](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm) | 332 (12-22) | 333 (+1) |
+| [Gitlab.com, 양자내성 SSH 키 지원 시작](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/) | 324 (12-22) | 325 (+1) |
+| [블루베리를 먹으면 인지 기능과 연결된 뇌 영역 혈류가 늘어난다](https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html) | 264 (12-22) | 265 (+1) |
 | [단백질 접힘 전문가가 수학자들에게 할 말이 있다](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/) | 250 (12-22) | 251 (+1) |
-| [17년 된 macOS 버그](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug) | 248 (246 (12-21)) | 249 (+1) |
-| [새 LiteRT 가속기로 데스크톱에서 Gemma 4를 더 빠르게](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/) | 240 (238 (12-21)) | 241 (+1) |
+| [17년 된 macOS 버그](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug) | 248 (12-22) | 249 (+1) |
+| [새 LiteRT 가속기로 데스크톱에서 Gemma 4를 더 빠르게](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/) | 240 (12-22) | 241 (+1) |
 | [반특이점](https://www.math.columbia.edu/~woit/wordpress/?p=16057) | 238 (12-22) | 239 (+1) |
-| [Yubikey-Agent, 이제 양자내성 SSH 키 지원](https://words.filippo.io/yubikey-agent-pqc/) | 232 (205 (12-21)) | 233 (+1) |
-| [사라진 IBM 슬라이드](https://mylesmarino.com/posts/ibm) | 230 (228 (12-21)) | 231 (+1) |
+| [Yubikey-Agent, 이제 양자내성 SSH 키 지원](https://words.filippo.io/yubikey-agent-pqc/) | 232 (12-22) | 233 (+1) |
+| [사라진 IBM 슬라이드](https://mylesmarino.com/posts/ibm) | 230 (12-22) | 231 (+1) |
 | [포르투갈 최대 은행, 사이버 공격 후 홈페이지와 앱 중단](https://www.cgd.pt/) | 228 (12-22) | 229 (+1) |
-| [Bill C-22 통과는 세대를 망치는 실수](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) | 1,660 (1,657 (12-21)) | 1,660 (+0) |
-| [안녕 Electron: Rune의 네이티브 데스크톱과 웹](https://opencode.ai/changelog/v2.6.0) | 1,041 (1,040 (12-21)) | 1,041 (+0) |
-| [당신 도시의 Hacker News 커뮤니티](https://meet.hn) | 875 (875 (12-21)) | 875 (+0) |
-| [Tell HN: LinkedIn, 프리미엄을 팔려고 사기까지 동원하다](https://news.ycombinator.com/item?id=50968901) | 873 (861 (12-21)) | 873 (+0) |
-| [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | 829 (827 (12-21)) | 829 (+0) |
-| [AI 연구에 대한 세이프가드 확대](https://www.anthropic.com/news/expanding-safeguards-ai-research) | 827 (823 (12-21)) | 827 (+0) |
-| [GTA VI, 이제 리눅스에서 30 FPS로 플레이 가능](https://portwatch-vi.xyz/) | 730 (726 (12-21)) | 730 (+0) |
-| [NoModem – 5달러짜리 ESP32-S3로 LTE: 모뎀 칩도, SIM 카드도 없이](https://github.com/jonathanmuller/NoModem) | 727 (725 (12-21)) | 727 (+0) |
-| [TypeScript의 새 Content Mapper API는 큰일이다](https://colinhacks.com/essays/typescript-content-mappers) | 580 (571 (12-21)) | 580 (+0) |
-| [Show HN: 토끼굴 탐험용 웹 브라우저](https://news.ycombinator.com/item?id=50975131) | 483 (477 (12-21)) | 483 (+0) |
-| [1Password, 가짜 면접이 침해로 이어지자 리눅스 기기 사용 중단](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) | 475 (470 (12-21)) | 475 (+0) |
-| [Cyberpunk 2077, M5 Max 맥북의 리눅스에서 70fps로 플레이 가능](https://weirdware.io/aurora/cyberpunk-performance.html) | 450 (446 (12-21)) | 450 (+0) |
-| [Ask HN: HN에도 자체 /meet 페이지가 있어야 할까요?](https://news.ycombinator.com/item?id=50950472) | 387 (386 (12-21)) | 387 (+0) |
-| [Libjpeg-Turbo의 미래](https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959) | 347 (345 (12-21)) | 347 (+0) |
-| [Pangram 바운티 청구됨](https://www.pangram.com/blog/false-positive-bounty-update-2026) | 325 (324 (12-21)) | 325 (+0) |
-| [L\[1/2\] 시간의 타원곡선 이산로그](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026) | 312 (311 (12-21)) | 312 (+0) |
-| [일본 스마트폰법 1년: 앱 수수료 인하, 4%는 브라우저·검색을 바꿨다](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens) | 307 (291 (12-21)) | 307 (+0) |
-| [3FS: 고성능 분산 파일시스템](https://github.com/deepseek-ai/3fs) | 296 (294 (12-21)) | 296 (+0) |
-| [40C3 – 일정 달력](https://fahrplan.events.ccc.de/congress/2026/fahrplan/) | 285 (281 (12-21)) | 285 (+0) |
-| [CVE-2026-128988: PHP 셸 이스케이프가 레거시 문자셋을 우회 – 명령 주입](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp) | 259 (258 (12-21)) | 259 (+0) |
-| [2026년 해킹은 지수적으로 늘었다 – CVE 32배 속도](https://www.petervijeh.com/projects/hacks-and-outages) | 250 (245 (12-21)) | 250 (+0) |
-| [Show HN: 드론·로봇용 라이다·SLAM 탑재 초소형 카메라](https://mightycamera.com/pro) | 232 (227 (12-21)) | 232 (+0) |
-| [3dfx에 무슨 일이 있었나](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/) | 217 (216 (12-21)) | 217 (+0) |
-| [Mathocalypse 트래커](https://defensesindepth.bio/mathocalypse-tracker/) | 216 (214 (12-21)) | 216 (+0) |
+| [Bill C-22 통과는 세대를 망치는 실수](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) | 1,660 (12-22) | 1,660 (+0) |
+| [안녕 Electron: Rune의 네이티브 데스크톱과 웹](https://opencode.ai/changelog/v2.6.0) | 1,041 (12-22) | 1,041 (+0) |
+| [당신 도시의 Hacker News 커뮤니티](https://meet.hn) | 875 (12-22) | 875 (+0) |
+| [Tell HN: LinkedIn, 프리미엄을 팔려고 사기까지 동원하다](https://news.ycombinator.com/item?id=50968901) | 873 (12-22) | 873 (+0) |
+| [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | 829 (12-22) | 829 (+0) |
+| [AI 연구에 대한 세이프가드 확대](https://www.anthropic.com/news/expanding-safeguards-ai-research) | 827 (12-22) | 827 (+0) |
+| [GTA VI, 이제 리눅스에서 30 FPS로 플레이 가능](https://portwatch-vi.xyz/) | 730 (12-22) | 730 (+0) |
+| [NoModem – 5달러짜리 ESP32-S3로 LTE: 모뎀 칩도, SIM 카드도 없이](https://github.com/jonathanmuller/NoModem) | 727 (12-22) | 727 (+0) |
+| [TypeScript의 새 Content Mapper API는 큰일이다](https://colinhacks.com/essays/typescript-content-mappers) | 580 (12-22) | 580 (+0) |
+| [Show HN: 토끼굴 탐험용 웹 브라우저](https://news.ycombinator.com/item?id=50975131) | 483 (12-22) | 483 (+0) |
+| [1Password, 가짜 면접이 침해로 이어지자 리눅스 기기 사용 중단](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) | 475 (12-22) | 475 (+0) |
+| [Cyberpunk 2077, M5 Max 맥북의 리눅스에서 70fps로 플레이 가능](https://weirdware.io/aurora/cyberpunk-performance.html) | 450 (12-22) | 450 (+0) |
+| [Ask HN: HN에도 자체 /meet 페이지가 있어야 할까요?](https://news.ycombinator.com/item?id=50950472) | 387 (12-22) | 387 (+0) |
+| [Libjpeg-Turbo의 미래](https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959) | 347 (12-22) | 347 (+0) |
+| [Pangram 바운티 청구됨](https://www.pangram.com/blog/false-positive-bounty-update-2026) | 325 (12-22) | 325 (+0) |
+| [L\[1/2\] 시간의 타원곡선 이산로그](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026) | 312 (12-22) | 312 (+0) |
+| [일본 스마트폰법 1년: 앱 수수료 인하, 4%는 브라우저·검색을 바꿨다](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens) | 307 (12-22) | 307 (+0) |
+| [3FS: 고성능 분산 파일시스템](https://github.com/deepseek-ai/3fs) | 296 (12-22) | 296 (+0) |
+| [40C3 – 일정 달력](https://fahrplan.events.ccc.de/congress/2026/fahrplan/) | 285 (12-22) | 285 (+0) |
+| [CVE-2026-128988: PHP 셸 이스케이프가 레거시 문자셋을 우회 – 명령 주입](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp) | 259 (12-22) | 259 (+0) |
+| [2026년 해킹은 지수적으로 늘었다 – CVE 32배 속도](https://www.petervijeh.com/projects/hacks-and-outages) | 250 (12-22) | 250 (+0) |
+| [Show HN: 드론·로봇용 라이다·SLAM 탑재 초소형 카메라](https://mightycamera.com/pro) | 232 (12-22) | 232 (+0) |
+| [3dfx에 무슨 일이 있었나](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/) | 217 (12-22) | 217 (+0) |
+| [Mathocalypse 트래커](https://defensesindepth.bio/mathocalypse-tracker/) | 216 (12-22) | 216 (+0) |
 
 ## 스루라인
 

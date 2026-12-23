@@ -353,96 +353,96 @@ It's keyword sentiment over a comment corpus from a site that has strong opinion
 | [Astra refuses to write code](https://news.ycombinator.com/item?id=51004152) | 346 (12-22) | 362 (+16) |
 | [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) | 925 (12-22) | 940 (+15) |
 | [Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit) | 224 (12-22) | 237 (+13) |
-| [Pi Roam](https://pi.dev/roam) | 892 (503 (12-21)) | 904 (+12) |
+| [Pi Roam](https://pi.dev/roam) | 892 (12-22) | 904 (+12) |
 | [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator) | 229 (12-22) | 240 (+11) |
-| [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) | 1,780 (1,671 (12-21)) | 1,790 (+10) |
-| [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | 1,280 (510 (12-21)) | 1,290 (+10) |
-| [OpenAI Voyager](https://openai.com/index/voyager/) | 637 (459 (12-21)) | 647 (+10) |
+| [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) | 1,780 (12-22) | 1,790 (+10) |
+| [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | 1,280 (12-22) | 1,290 (+10) |
+| [OpenAI Voyager](https://openai.com/index/voyager/) | 637 (12-22) | 647 (+10) |
 | [I am not afraid for the future of mathematics](https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/) | 261 (12-22) | 270 (+9) |
-| [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/) | 539 (211 (12-21)) | 547 (+8) |
+| [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/) | 539 (12-22) | 547 (+8) |
 | [Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) | 263 (12-22) | 271 (+8) |
-| [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/) | 387 (351 (12-21)) | 394 (+7) |
+| [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/) | 387 (12-22) | 394 (+7) |
 | [Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months) | 270 (12-22) | 277 (+7) |
-| [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) | 2,154 (2,146 (12-21)) | 2,160 (+6) |
+| [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) | 2,154 (12-22) | 2,160 (+6) |
 | [Starship Flight 16](https://www.spacex.com/launches/starship-flight-16) | 270 (12-22) | 276 (+6) |
 | [Apple Container (2025)](https://github.com/apple/container) | 256 (12-22) | 262 (+6) |
-| [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/) | 913 (835 (12-21)) | 918 (+5) |
-| [There's currently no reason to use Fable 5.2 or Opus 5.5](https://micjm.com/blog/fable-5-2-and-opus-5-5/) | 662 (481 (12-21)) | 667 (+5) |
-| [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) | 516 (512 (12-21)) | 521 (+5) |
-| [Not a great way for paying back what you learned from others](https://twitter.com/arthurmensch/status/2134902728568774739) | 1,366 (1,270 (12-21)) | 1,370 (+4) |
-| [It's already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) | 919 (888 (12-21)) | 923 (+4) |
-| [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) | 789 (753 (12-21)) | 793 (+4) |
-| [Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html) | 498 (431 (12-21)) | 502 (+4) |
-| [Darktable 5.8](https://www.darktable.org/2026/12/darktable-5.8.0-released/) | 319 (217 (12-21)) | 323 (+4) |
-| [The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer) | 262 (254 (12-21)) | 266 (+4) |
-| [The end of Anna's Archive](https://annas-archive.gl/) | 4,041 (4,033 (12-21)) | 4,044 (+3) |
-| [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) | 2,937 (2,923 (12-21)) | 2,940 (+3) |
-| [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) | 1,655 (1,619 (12-21)) | 1,658 (+3) |
-| [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) | 1,495 (1,488 (12-21)) | 1,498 (+3) |
-| [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) | 850 (841 (12-21)) | 853 (+3) |
-| [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) | 582 (554 (12-21)) | 585 (+3) |
-| [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) | 331 (213 (12-21)) | 334 (+3) |
-| [Internet Friends](https://xkcd.com/3338/) | 3,408 (3,390 (12-21)) | 3,410 (+2) |
-| [Own Your Phone](https://www.ownyourphone.org/) | 2,048 (2,036 (12-21)) | 2,050 (+2) |
-| [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) | 1,697 (1,695 (12-21)) | 1,699 (+2) |
-| [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded) | 951 (951 (12-21)) | 953 (+2) |
-| [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg) | 791 (774 (12-21)) | 793 (+2) |
-| [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) | 780 (776 (12-21)) | 782 (+2) |
-| [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) | 597 (589 (12-21)) | 599 (+2) |
-| [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) | 515 (511 (12-21)) | 517 (+2) |
-| [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter) | 440 (436 (12-21)) | 442 (+2) |
-| [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again) | 373 (371 (12-21)) | 375 (+2) |
-| [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/) | 360 (287 (12-21)) | 362 (+2) |
-| [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall) | 248 (240 (12-21)) | 250 (+2) |
+| [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/) | 913 (12-22) | 918 (+5) |
+| [There's currently no reason to use Fable 5.2 or Opus 5.5](https://micjm.com/blog/fable-5-2-and-opus-5-5/) | 662 (12-22) | 667 (+5) |
+| [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) | 516 (12-22) | 521 (+5) |
+| [Not a great way for paying back what you learned from others](https://twitter.com/arthurmensch/status/2134902728568774739) | 1,366 (12-22) | 1,370 (+4) |
+| [It's already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) | 919 (12-22) | 923 (+4) |
+| [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) | 789 (12-22) | 793 (+4) |
+| [Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html) | 498 (12-22) | 502 (+4) |
+| [Darktable 5.8](https://www.darktable.org/2026/12/darktable-5.8.0-released/) | 319 (12-22) | 323 (+4) |
+| [The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer) | 262 (12-22) | 266 (+4) |
+| [The end of Anna's Archive](https://annas-archive.gl/) | 4,041 (12-22) | 4,044 (+3) |
+| [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) | 2,937 (12-22) | 2,940 (+3) |
+| [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) | 1,655 (12-22) | 1,658 (+3) |
+| [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) | 1,495 (12-22) | 1,498 (+3) |
+| [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) | 850 (12-22) | 853 (+3) |
+| [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) | 582 (12-22) | 585 (+3) |
+| [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) | 331 (12-22) | 334 (+3) |
+| [Internet Friends](https://xkcd.com/3338/) | 3,408 (12-22) | 3,410 (+2) |
+| [Own Your Phone](https://www.ownyourphone.org/) | 2,048 (12-22) | 2,050 (+2) |
+| [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) | 1,697 (12-22) | 1,699 (+2) |
+| [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded) | 951 (12-22) | 953 (+2) |
+| [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg) | 791 (12-22) | 793 (+2) |
+| [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) | 780 (12-22) | 782 (+2) |
+| [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) | 597 (12-22) | 599 (+2) |
+| [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) | 515 (12-22) | 517 (+2) |
+| [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter) | 440 (12-22) | 442 (+2) |
+| [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again) | 373 (12-22) | 375 (+2) |
+| [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/) | 360 (12-22) | 362 (+2) |
+| [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall) | 248 (12-22) | 250 (+2) |
 | [Free the Firmware](https://freethefirmware.org/) | 241 (12-22) | 243 (+2) |
-| [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor) | 231 (225 (12-21)) | 233 (+2) |
-| [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) | 1,889 (1,877 (12-21)) | 1,890 (+1) |
-| [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809) | 1,190 (1,184 (12-21)) | 1,191 (+1) |
-| [Anthropic's Rattle Language](https://github.com/anthropics/rattle) | 813 (811 (12-21)) | 814 (+1) |
-| [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) | 585 (584 (12-21)) | 586 (+1) |
-| [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app) | 495 (494 (12-21)) | 496 (+1) |
-| [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937) | 452 (450 (12-21)) | 453 (+1) |
-| [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/) | 449 (391 (12-21)) | 450 (+1) |
-| [ADHD Simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html) | 410 (402 (12-21)) | 411 (+1) |
-| [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture) | 385 (384 (12-21)) | 386 (+1) |
-| [My first hardware project in Shenzhen](https://livingmechanisms.com/blog/piaf-in-shenzhen/) | 376 (373 (12-21)) | 377 (+1) |
-| [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds) | 366 (277 (12-21)) | 367 (+1) |
-| [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt) | 347 (341 (12-21)) | 348 (+1) |
-| [EY study finds AI value is lost where work hasn’t been redesigned](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) | 342 (308 (12-21)) | 343 (+1) |
-| [Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm) | 332 (330 (12-21)) | 333 (+1) |
-| [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/) | 324 (319 (12-21)) | 325 (+1) |
-| [Eating blueberries increases blood flow to brain regions linked to cognition](https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html) | 264 (260 (12-21)) | 265 (+1) |
+| [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor) | 231 (12-22) | 233 (+2) |
+| [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) | 1,889 (12-22) | 1,890 (+1) |
+| [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809) | 1,190 (12-22) | 1,191 (+1) |
+| [Anthropic's Rattle Language](https://github.com/anthropics/rattle) | 813 (12-22) | 814 (+1) |
+| [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) | 585 (12-22) | 586 (+1) |
+| [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app) | 495 (12-22) | 496 (+1) |
+| [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937) | 452 (12-22) | 453 (+1) |
+| [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/) | 449 (12-22) | 450 (+1) |
+| [ADHD Simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html) | 410 (12-22) | 411 (+1) |
+| [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture) | 385 (12-22) | 386 (+1) |
+| [My first hardware project in Shenzhen](https://livingmechanisms.com/blog/piaf-in-shenzhen/) | 376 (12-22) | 377 (+1) |
+| [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds) | 366 (12-22) | 367 (+1) |
+| [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt) | 347 (12-22) | 348 (+1) |
+| [EY study finds AI value is lost where work hasn’t been redesigned](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) | 342 (12-22) | 343 (+1) |
+| [Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm) | 332 (12-22) | 333 (+1) |
+| [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/) | 324 (12-22) | 325 (+1) |
+| [Eating blueberries increases blood flow to brain regions linked to cognition](https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html) | 264 (12-22) | 265 (+1) |
 | [A protein-folding expert would like a word with mathematicians](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/) | 250 (12-22) | 251 (+1) |
-| [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug) | 248 (246 (12-21)) | 249 (+1) |
-| [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/) | 240 (238 (12-21)) | 241 (+1) |
+| [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug) | 248 (12-22) | 249 (+1) |
+| [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/) | 240 (12-22) | 241 (+1) |
 | [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057) | 238 (12-22) | 239 (+1) |
-| [Yubikey-Agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/) | 232 (205 (12-21)) | 233 (+1) |
-| [The Missing IBM Slides](https://mylesmarino.com/posts/ibm) | 230 (228 (12-21)) | 231 (+1) |
+| [Yubikey-Agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/) | 232 (12-22) | 233 (+1) |
+| [The Missing IBM Slides](https://mylesmarino.com/posts/ibm) | 230 (12-22) | 231 (+1) |
 | [Portugal's largest bank shuts website and app after cyberattack](https://www.cgd.pt/) | 228 (12-22) | 229 (+1) |
-| [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) | 1,660 (1,657 (12-21)) | 1,660 (+0) |
-| [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) | 1,041 (1,040 (12-21)) | 1,041 (+0) |
-| [The Hacker News community in your city](https://meet.hn) | 875 (875 (12-21)) | 875 (+0) |
-| [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901) | 873 (861 (12-21)) | 873 (+0) |
-| [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | 829 (827 (12-21)) | 829 (+0) |
-| [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) | 827 (823 (12-21)) | 827 (+0) |
-| [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/) | 730 (726 (12-21)) | 730 (+0) |
-| [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem) | 727 (725 (12-21)) | 727 (+0) |
-| [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) | 580 (571 (12-21)) | 580 (+0) |
-| [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) | 483 (477 (12-21)) | 483 (+0) |
-| [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) | 475 (470 (12-21)) | 475 (+0) |
-| [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) | 450 (446 (12-21)) | 450 (+0) |
-| [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472) | 387 (386 (12-21)) | 387 (+0) |
-| [The Future of Libjpeg-Turbo](https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959) | 347 (345 (12-21)) | 347 (+0) |
-| [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026) | 325 (324 (12-21)) | 325 (+0) |
-| [Elliptic Curve Discrete Logarithms in L\[1/2\] Time](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026) | 312 (311 (12-21)) | 312 (+0) |
-| [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens) | 307 (291 (12-21)) | 307 (+0) |
-| [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs) | 296 (294 (12-21)) | 296 (+0) |
-| [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/) | 285 (281 (12-21)) | 285 (+0) |
-| [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp) | 259 (258 (12-21)) | 259 (+0) |
-| [Hacks went exponential in 2026 – CVEs hit a 32x pace](https://www.petervijeh.com/projects/hacks-and-outages) | 250 (245 (12-21)) | 250 (+0) |
-| [Show HN: Tiny Camera with Lidar and SLAM for drones and robots](https://mightycamera.com/pro) | 232 (227 (12-21)) | 232 (+0) |
-| [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/) | 217 (216 (12-21)) | 217 (+0) |
-| [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/) | 216 (214 (12-21)) | 216 (+0) |
+| [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) | 1,660 (12-22) | 1,660 (+0) |
+| [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) | 1,041 (12-22) | 1,041 (+0) |
+| [The Hacker News community in your city](https://meet.hn) | 875 (12-22) | 875 (+0) |
+| [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901) | 873 (12-22) | 873 (+0) |
+| [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | 829 (12-22) | 829 (+0) |
+| [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) | 827 (12-22) | 827 (+0) |
+| [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/) | 730 (12-22) | 730 (+0) |
+| [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem) | 727 (12-22) | 727 (+0) |
+| [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) | 580 (12-22) | 580 (+0) |
+| [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) | 483 (12-22) | 483 (+0) |
+| [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) | 475 (12-22) | 475 (+0) |
+| [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) | 450 (12-22) | 450 (+0) |
+| [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472) | 387 (12-22) | 387 (+0) |
+| [The Future of Libjpeg-Turbo](https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959) | 347 (12-22) | 347 (+0) |
+| [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026) | 325 (12-22) | 325 (+0) |
+| [Elliptic Curve Discrete Logarithms in L\[1/2\] Time](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026) | 312 (12-22) | 312 (+0) |
+| [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens) | 307 (12-22) | 307 (+0) |
+| [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs) | 296 (12-22) | 296 (+0) |
+| [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/) | 285 (12-22) | 285 (+0) |
+| [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp) | 259 (12-22) | 259 (+0) |
+| [Hacks went exponential in 2026 – CVEs hit a 32x pace](https://www.petervijeh.com/projects/hacks-and-outages) | 250 (12-22) | 250 (+0) |
+| [Show HN: Tiny Camera with Lidar and SLAM for drones and robots](https://mightycamera.com/pro) | 232 (12-22) | 232 (+0) |
+| [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/) | 217 (12-22) | 217 (+0) |
+| [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/) | 216 (12-22) | 216 (+0) |
 
 ## Throughline
 
