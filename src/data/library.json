@@ -1548,5 +1548,43 @@
     "backdropColor": "linear-gradient(135deg, #33525c 0%, #1d3540 50%, #0a1418 100%)",
     "externalUrl": "https://www.amazon.com/dp/1633435016",
     "coverUrl": "https://m.media-amazon.com/images/I/7157UO5p4cL._SL1500_.jpg"
+  },
+  {
+    "id": "the-further-mis-adventures-of-cliff-booth",
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "type": "movie",
+    "status": "completed",
+    "releaseYear": 2026,
+    "creator": "David Fincher",
+    "rating": 8,
+    "review": "",
+    "watchDate": "2026-12-23",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime"
+    ],
+    "backdropColor": "linear-gradient(135deg, #d4a24c 0%, #8a4b1f 50%, #1b1410 100%)",
+    "externalUrl": "https://www.imdb.com/title/tt36408401/",
+    "coverUrl": "https://m.media-amazon.com/images/M/MV5BMDgzOWExNGMtOWVhNy00ZGVlLTg1MDQtODA4NWFjOTM5MzE1XkEyXkFqcGc@._V1_.jpg"
+  },
+  {
+    "id": "ray-gunn",
+    "title": "Ray Gunn",
+    "type": "movie",
+    "status": "completed",
+    "releaseYear": 2026,
+    "creator": "Brad Bird",
+    "rating": 6,
+    "review": "",
+    "watchDate": "2026-12-22",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "backdropColor": "linear-gradient(135deg, #1b3b4a 0%, #2a6f6a 50%, #e0a23c 100%)",
+    "externalUrl": "https://www.imdb.com/title/tt18270542/",
+    "coverUrl": "https://m.media-amazon.com/images/M/MV5BNzBiOThmMTMtNTM4Zi00MDE2LWEyNmQtZTU0M2Q0NTM1NTU4XkEyXkFqcGc@._V1_.jpg"
   }
 ]
