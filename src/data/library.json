@@ -1586,5 +1586,23 @@
     "backdropColor": "linear-gradient(135deg, #1b3b4a 0%, #2a6f6a 50%, #e0a23c 100%)",
     "externalUrl": "https://www.imdb.com/title/tt18270542/",
     "coverUrl": "https://m.media-amazon.com/images/M/MV5BNzBiOThmMTMtNTM4Zi00MDE2LWEyNmQtZTU0M2Q0NTM1NTU4XkEyXkFqcGc@._V1_.jpg"
+  },
+  {
+    "id": "possible-love",
+    "title": "Possible Love",
+    "type": "movie",
+    "status": "completed",
+    "releaseYear": 2026,
+    "creator": "Lee Chang-dong",
+    "rating": 9,
+    "review": "Best movie of 2026 for me.",
+    "watchDate": "2026-12-24",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "backdropColor": "linear-gradient(135deg, #4a5d6a 0%, #2c3a44 50%, #12181c 100%)",
+    "externalUrl": "https://www.imdb.com/title/tt37803364/",
+    "coverUrl": "https://m.media-amazon.com/images/M/MV5BMTk4NjU5NjQtZjQxOS00OGIwLThhM2MtYWU1OTc4Y2M4NGVmXkEyXkFqcGc@._V1_.jpg"
   }
 ]
