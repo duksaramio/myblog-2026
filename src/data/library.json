@@ -1605,5 +1605,24 @@
     "backdropColor": "linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%)",
     "externalUrl": "https://www.imdb.com/title/tt38973703/",
     "coverUrl": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
+  },
+  {
+    "id": "the-joy-of-x",
+    "title": "The Joy of x: A Guided Tour of Math, from One to Infinity",
+    "type": "book",
+    "status": "reading",
+    "releaseYear": 2012,
+    "creator": "Steven Strogatz",
+    "rating": 0,
+    "review": "",
+    "watchDate": "2026-12-26",
+    "genres": [
+      "Mathematics",
+      "Science",
+      "Nonfiction"
+    ],
+    "backdropColor": "linear-gradient(135deg, #2c3e50 0%, #3498db 100%)",
+    "externalUrl": "https://www.amazon.com/dp/0544105850",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/0544105850-L.jpg"
   }
 ]
