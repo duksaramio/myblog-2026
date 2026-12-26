@@ -1586,5 +1586,24 @@
     "backdropColor": "linear-gradient(135deg, #4a5d6a 0%, #2c3a44 50%, #12181c 100%)",
     "externalUrl": "https://www.imdb.com/title/tt37803364/",
     "coverUrl": "https://m.media-amazon.com/images/M/MV5BMTk4NjU5NjQtZjQxOS00OGIwLThhM2MtYWU1OTc4Y2M4NGVmXkEyXkFqcGc@._V1_.jpg"
+  },
+  {
+    "id": "proxies",
+    "title": "Proxies",
+    "type": "movie",
+    "status": "completed",
+    "releaseYear": 2026,
+    "creator": "Oriol Paulo",
+    "rating": 7,
+    "review": "",
+    "watchDate": "2026-12-26",
+    "genres": [
+      "Mystery",
+      "Thriller",
+      "Crime"
+    ],
+    "backdropColor": "linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%)",
+    "externalUrl": "https://www.imdb.com/title/tt38973703/",
+    "coverUrl": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
   }
 ]
