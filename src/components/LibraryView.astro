@@ -94,7 +94,7 @@ const seo = {
         <div class="tabs-group" role="tablist">
           <button class="tab-btn active" data-type="all" role="tab" aria-selected="true">{t('library.all')}</button>
           <button class="tab-btn" data-type="book" role="tab" aria-selected="false">{t('library.books')}</button>
-          <button class="tab-btn" data-type="movie" role="tab" aria-selected="false">{t('library.moviesTv')}</button>
+          <button class="tab-btn" data-type="movie" role="tab" aria-selected="false">{t('library.movies')}</button>
           <button class="tab-btn" data-type="tv" role="tab" aria-selected="false">{t('library.tv')}</button>
         </div>
 
@@ -161,12 +161,12 @@ const seo = {
         else if (item.type === 'movie') creatorLabel = locale === 'ko' ? '감독:' : locale === 'zh' ? '导演:' : 'Dir:';
 
         // Status string formatting
-        let displayStatus = item.status.replace('-', ' ');
+        let displayStatus = item.status.replace(/-/g, ' ');
         if (item.status === 'completed') {
           displayStatus = item.type === 'book' ? t('library.read') : (locale === 'ko' ? '완료' : locale === 'zh' ? '已完成' : 'Completed');
-        } else if (item.status === 'watching') {
+        } else if (item.status === 'watching' || item.status === 'reading') {
           displayStatus = item.type === 'book' ? t('library.reading') : (locale === 'ko' ? '시청 중' : locale === 'zh' ? '观看中' : 'Watching');
-        } else if (item.status === 'plan-to-watch') {
+        } else if (item.status === 'plan-to-watch' || item.status === 'plan-to-read') {
           displayStatus = item.type === 'book' ? t('library.planToRead') : (locale === 'ko' ? '볼 예정' : locale === 'zh' ? '想看' : 'Plan to Watch');
         }
 
@@ -626,11 +626,13 @@ const seo = {
     background-color: #2e7d32;
   }
 
-  .status-dot.watching {
+  .status-dot.watching,
+  .status-dot.reading {
     background-color: #1565c0;
   }
 
-  .status-dot.plan-to-watch {
+  .status-dot.plan-to-watch,
+  .status-dot.plan-to-read {
     background-color: #ef6c00;
   }
 
@@ -1102,7 +1104,12 @@ const seo = {
     const filteredCards = cards.filter(card => {
       const cardElement = card as HTMLElement;
       const typeMatch = currentTypeFilter === 'all' || cardElement.dataset.type === currentTypeFilter;
-      const statusMatch = status === 'all' || cardElement.dataset.status === status;
+      const cardStatus = cardElement.dataset.status || '';
+      const statusMatch =
+        status === 'all' ||
+        cardStatus === status ||
+        (status === 'watching' && cardStatus === 'reading') ||
+        (status === 'plan-to-watch' && cardStatus === 'plan-to-read');
       const cardGenres = cardElement.dataset.genres ? cardElement.dataset.genres.split(',') : [];
       const genreMatch = genre === 'all' || cardGenres.includes(genre);
       const title = cardElement.dataset.title || '';
