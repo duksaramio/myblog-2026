@@ -49,6 +49,7 @@
 
 ## 4. Verification & Deployment Pipeline
 - **Automatic Deep-Dive & Fifth-Grader Insight Blog Publishing:** Whenever `/deep-dive` (`.agents/skills/deep-dive/SKILL.md`) or `/fifth-grader` (`.agents/skills/fifth-grader/SKILL.md`) is invoked, always automatically write, build, commit, push, and deploy the corresponding trilingual (`blog`, `blog_ko`, `blog_zh`) insight blog post on `duklee.net` as part of the skill execution without waiting for a separate user prompt.
+- **Automatic Library URL Ingestion:** Whenever the user pastes one or more URLs for books, movies, or TV series (e.g., IMDb, Amazon, Goodreads, Letterboxd, TMDB, Rotten Tomatoes, Wikipedia, or publisher pages), automatically follow `.agents/skills/update-library/SKILL.md` to research each item, update `src/data/library.json`, verify `npm run build`, and commit and push to `origin/main` without waiting for extra confirmation.
 - Always verify the Astro build before committing:
   `npm run build`
 - Deploy only after the build succeeds:
