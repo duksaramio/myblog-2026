@@ -1624,5 +1624,24 @@
     "backdropColor": "linear-gradient(135deg, #2c3e50 0%, #3498db 100%)",
     "externalUrl": "https://www.amazon.com/dp/0544105850",
     "coverUrl": "https://covers.openlibrary.org/b/isbn/0544105850-L.jpg"
+  },
+  {
+    "id": "an-illustrated-guide-to-ai-agents",
+    "title": "An Illustrated Guide to AI Agents: Concepts and Code for Building Agents with LLMs, Tools, and Memory",
+    "type": "book",
+    "status": "reading",
+    "releaseYear": 2026,
+    "creator": "Maarten Grootendorst & Jay Alammar",
+    "rating": 0,
+    "review": "",
+    "watchDate": "2026-12-26",
+    "genres": [
+      "AI",
+      "Machine Learning",
+      "Programming"
+    ],
+    "backdropColor": "linear-gradient(135deg, #2c5e7a 0%, #1a3647 50%, #0f1f2b 100%)",
+    "externalUrl": "https://www.amazon.com/dp/B0GTYL2QSJ",
+    "coverUrl": "https://covers.oreillystatic.com/images/9798341662698/lrg.jpg"
   }
 ]
