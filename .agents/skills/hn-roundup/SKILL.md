@@ -1,16 +1,16 @@
 ---
 name: hn-roundup
 description: >-
-  Generate and publish the daily Hacker News Front Page Roundup blog post in English and Korean
-  for myblog-2026 (duklee.net). Snapshots the 500 ranked HN IDs (>=200 points), diffs against
-  prior archived roundups, fetches primary articles and top HN comments, writes both EN and KO
+  Generate and publish the daily Hacker News Front Page Roundup blog post in English, Korean, and
+  Chinese for myblog-2026 (duklee.net). Snapshots the 500 ranked HN IDs (>=200 points), diffs against
+  prior archived roundups, fetches primary articles and top HN comments, writes EN, KO, and ZH
   posts with the exact editorial style and Still on the page delta table, verifies npm run build,
   commits and pushes to origin/main, and deploys.
 ---
 
 # Daily Hacker News Front Page Roundup
 
-Use this runbook to generate, verify, commit, push, and deploy the daily Hacker News Front Page Roundup (`EN` + `KO`) on `duklee.net`.
+Use this runbook to generate, verify, commit, push, and deploy the daily Hacker News Front Page Roundup (`EN` + `KO` + `ZH`) on `duklee.net`.
 
 ## 1. Snapshot & Archive Diff
 Run the deterministic stdlib-only fetcher script:
@@ -92,14 +92,36 @@ Path: `src/content/blog_ko/<YYYY-MM-DD>-hn-frontpage-roundup.md`
   - `## 스틸 온 더 페이지` with table header `| 스토리 | 이전 | <M>월 <D>일 |` (preserving exact URLs, prior scores, dates, today scores, and deltas; translate story titles cleanly).
   - `## 스루라인`
 
-## 4. Verify, Build, Commit, Push, and Deploy
+## 4. Write the Chinese Post
+Path: `src/content/blog_zh/<YYYY-MM-DD>-hn-frontpage-roundup.md`
+
+- Frontmatter:
+  ```yaml
+  ---
+  title: "Hacker News 首页精选 — <YYYY>年<M>月<D>日"
+  pubDate: <YYYY-MM-DD>
+  description: "<natural Simplified Chinese translation of EN description>"
+  draft: false
+  tags: ["hacker-news", "roundup", "ai", "tech"]
+  lang: "zh"
+  ---
+  ```
+- Translate every paragraph naturally into crisp, dry, analytical Simplified Chinese matching the English post's tone. Keep proper nouns, technical identifiers, product/model names, URLs, and exact numbers/scores unchanged.
+- Story headings: `## <中文标题> — <score:,> 点`
+- Story metadata lines:
+  `**<score:,> 点** · <comments:,> 条评论 · [<domain>](<url>) · [HN 讨论](https://news.ycombinator.com/item?id=<id>)`
+- Section headings:
+  - `## 仍在榜上的热门报道` with table header `| 报道标题 | 上期记录 | <M>月<D>日 |` (preserving exact URLs, prior scores, dates, today scores, and deltas; story titles in the carryover table may remain in original English or be cleanly translated).
+  - `## 主线脉络`
+
+## 5. Verify, Build, Commit, Push, and Deploy
 1. Remove the temporary snapshot file `/tmp/hn-roundup-<YYYY-MM-DD>.json`.
-2. Confirm both files exist, have valid double-quoted YAML `title` and `description`, matching story counts and scores across EN and KO, and no broken table rows.
+2. Confirm all three files (`blog`, `blog_ko`, `blog_zh`) exist, have valid double-quoted YAML `title` and `description`, matching story counts and scores across EN, KO, and ZH, and no broken table rows.
 3. Run `npm run build` and confirm exit code `0`.
-4. Stage **only** the two new roundup files:
+4. Stage **only** the three new roundup files:
    ```bash
-   git add src/content/blog/<YYYY-MM-DD>-hn-frontpage-roundup.md src/content/blog_ko/<YYYY-MM-DD>-hn-frontpage-roundup.md
-   git commit -m "blog: HN front page roundup <YYYY-MM-DD> (+ko)"
+   git add src/content/blog/<YYYY-MM-DD>-hn-frontpage-roundup.md src/content/blog_ko/<YYYY-MM-DD>-hn-frontpage-roundup.md src/content/blog_zh/<YYYY-MM-DD>-hn-frontpage-roundup.md
+   git commit -m "blog: HN front page roundup <YYYY-MM-DD> (+ko, +zh)"
    git push origin main
    ```
 5. Run `npm run deploy` to publish live to Cloudflare Workers.
