@@ -1,4 +1,5 @@
 ---
+import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from './Header.astro';
 import profile from '../data/profile.json';
@@ -11,6 +12,10 @@ interface Props {
 
 const { locale = 'en' } = Astro.props;
 const t = useTranslations(locale);
+
+const studyGuides = await getCollection('study_guides');
+const studyGuideIds = new Set(studyGuides.map((g) => g.data.bookId || g.id));
+const studyGuideBase = locale === 'ko' ? '/ko/library' : locale === 'zh' ? '/zh/library' : '/library';
 
 // Calculate initial statistics
 const totalCount = library.length;
@@ -170,6 +175,9 @@ const seo = {
           displayStatus = item.type === 'book' ? t('library.planToRead') : (locale === 'ko' ? '볼 예정' : locale === 'zh' ? '想看' : 'Plan to Watch');
         }
 
+        const hasStudyGuide = item.type === 'book' && studyGuideIds.has(item.id);
+        const studyGuideUrl = `${studyGuideBase}/${item.id}`;
+
         return (
           <div 
             class="media-card" 
@@ -220,6 +228,15 @@ const seo = {
                   <span class="genre-tag">{genre}</span>
                 ))}
                 {item.genres.length > 2 && <span class="genre-tag-more">+{item.genres.length - 2}</span>}
+                {hasStudyGuide && (
+                  <a href={studyGuideUrl} class="study-guide-pill" title={t('library.readStudyGuide')}>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                      <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                    <span>{t('library.studyGuide')}</span>
+                  </a>
+                )}
                 {item.externalUrl && (
                   <a href={item.externalUrl} target="_blank" rel="noopener noreferrer" class="card-link-icon" title={item.type === 'book' ? (locale === 'ko' ? '아마존에서 보기' : locale === 'zh' ? '在亚马逊查看' : 'View on Amazon') : (locale === 'ko' ? 'IMDb에서 보기' : locale === 'zh' ? '在 IMDb 查看' : 'View on IMDb')}>
                     <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -249,7 +266,7 @@ const seo = {
                     <span class="modal-meta-item"><strong>{t('library.status')}:</strong> <span class="status-capitalize">{displayStatus}</span></span>
                     {item.watchDate && (
                       <span class="modal-meta-item">
-                        <strong>{item.type === 'book' ? (locale === 'ko' ? '완독:' : locale === 'zh' ? '读完:' : 'Read:') : (locale === 'ko' ? '시청:' : locale === 'zh' ? '观看:' : 'Watched:')}</strong> {formattedDate}
+                        <strong>{item.type === 'book' ? (item.status === 'reading' ? `${t('library.started')}:` : (locale === 'ko' ? '완독:' : locale === 'zh' ? '读完:' : 'Read:')) : (locale === 'ko' ? '시청:' : locale === 'zh' ? '观看:' : 'Watched:')}</strong> {formattedDate}
                       </span>
                     )}
                   </div>
@@ -269,11 +286,18 @@ const seo = {
                     </div>
                   )}
 
-                  {item.externalUrl && (
+                  {(hasStudyGuide || item.externalUrl) && (
                     <div class="modal-link-action">
-                      <a href={item.externalUrl} target="_blank" rel="noopener noreferrer" class="external-btn-link">
-                        {item.type === 'book' ? t('library.findOnAmazon') : t('library.viewOnImdb')} ↗
-                      </a>
+                      {hasStudyGuide && (
+                        <a href={studyGuideUrl} class="study-guide-btn-link">
+                          {t('library.readStudyGuide')} →
+                        </a>
+                      )}
+                      {item.externalUrl && (
+                        <a href={item.externalUrl} target="_blank" rel="noopener noreferrer" class="external-btn-link">
+                          {item.type === 'book' ? t('library.findOnAmazon') : t('library.viewOnImdb')} ↗
+                        </a>
+                      )}
                     </div>
                   )}
                 </div>
@@ -922,6 +946,29 @@ const seo = {
     color: var(--text-color);
   }
 
+  .study-guide-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 500;
+    text-decoration: none;
+    color: var(--text-color);
+    background-color: rgba(21, 101, 192, 0.08);
+    border: 1px solid rgba(21, 101, 192, 0.28);
+    padding: 2px 7px;
+    border-radius: 12px;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+  }
+
+  .study-guide-pill:hover {
+    background-color: var(--text-color);
+    color: var(--bg-color);
+    border-color: var(--text-color);
+  }
+
   .card-link-icon {
     margin-left: auto;
     color: var(--text-muted);
@@ -942,6 +989,30 @@ const seo = {
 
   :global(.modal-link-action) {
     margin-top: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+  }
+
+  :global(.study-guide-btn-link) {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-decoration: none;
+    color: var(--bg-color);
+    background-color: var(--text-color);
+    border: 1px solid var(--text-color);
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: opacity 0.2s ease;
+    font-weight: 500;
+  }
+
+  :global(.study-guide-btn-link:hover) {
+    opacity: 0.85;
   }
 
   :global(.external-btn-link) {
@@ -1337,7 +1408,7 @@ const seo = {
     htmlCard.addEventListener('click', () => openModal(htmlCard));
   });
 
-  const linkIcons = document.querySelectorAll('.card-link-icon');
+  const linkIcons = document.querySelectorAll('.card-link-icon, .study-guide-pill');
   linkIcons.forEach(icon => {
     icon.addEventListener('click', (e) => {
       e.stopPropagation();

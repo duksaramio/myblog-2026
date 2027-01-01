@@ -58,9 +58,36 @@ const blog_zh = defineCollection({
 	schema: postZhSchema,
 });
 
+const createStudyGuideSchema = (defaultLang: 'en' | 'ko' | 'zh') =>
+	z.object({
+		bookId: z.string(),
+		title: z.string(),
+		description: z.string(),
+		updatedDate: z.coerce.date(),
+		lang: z.enum(['en', 'ko', 'zh']).optional().default(defaultLang),
+	});
+
+const study_guides = defineCollection({
+	loader: glob({ pattern: '**/*.md', base: './src/content/study_guides' }),
+	schema: createStudyGuideSchema('en'),
+});
+
+const study_guides_ko = defineCollection({
+	loader: glob({ pattern: '**/*.md', base: './src/content/study_guides_ko' }),
+	schema: createStudyGuideSchema('ko'),
+});
+
+const study_guides_zh = defineCollection({
+	loader: glob({ pattern: '**/*.md', base: './src/content/study_guides_zh' }),
+	schema: createStudyGuideSchema('zh'),
+});
+
 export const collections = {
 	blog,
 	nakseojang,
 	blog_ko,
 	blog_zh,
+	study_guides,
+	study_guides_ko,
+	study_guides_zh,
 };

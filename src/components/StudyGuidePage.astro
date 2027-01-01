@@ -1,0 +1,242 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import BlogPostLayout from '../layouts/BlogPostLayout.astro';
+import profile from '../data/profile.json';
+import type library from '../data/library.json';
+import { useTranslations, type SupportedLanguage } from '../i18n/ui';
+
+type LibraryItem = (typeof library)[number];
+
+interface Props {
+	guide: CollectionEntry<'study_guides' | 'study_guides_ko' | 'study_guides_zh'>;
+	book?: LibraryItem;
+	locale: SupportedLanguage;
+}
+
+const { guide, book, locale } = Astro.props;
+const t = useTranslations(locale);
+const { Content } = await render(guide);
+
+const pageUrl = new URL(Astro.url.pathname, Astro.site || 'https://duklee.net').href;
+const rawMarkdown = `# ${guide.data.title}\n\nSource: ${pageUrl}\n\n${(guide.body || '').trim()}`;
+const libraryUrl = locale === 'ko' ? '/ko/library' : locale === 'zh' ? '/zh/library' : '/library';
+
+const statusLabel = book
+	? book.status === 'reading'
+		? t('library.reading')
+		: book.status === 'completed'
+		? t('library.read')
+		: book.status === 'plan-to-read'
+		? t('library.planToRead')
+		: book.status
+	: '';
+---
+
+<BlogPostLayout
+	title={guide.data.title}
+	description={guide.data.description}
+	pubDate={guide.data.updatedDate}
+	image={book?.coverUrl || '/og-image.png'}
+	backUrl={libraryUrl}
+	backLabel={t('library.backToLibrary')}
+	rawMarkdown={rawMarkdown}
+	locale={locale}
+	banner={profile.banner}
+>
+	{book && (
+		<div slot="header-extra" class="book-context-card">
+			{book.coverUrl && (
+				<div class="book-cover-wrap">
+					<img
+						src={book.coverUrl}
+						alt={`${book.title} cover`}
+						class="book-cover-img"
+						loading="eager"
+					/>
+				</div>
+			)}
+			<div class="book-meta-body">
+				<p class="book-kicker">{t('library.studyGuide')}</p>
+				<h2 class="book-canonical-title">{book.title}</h2>
+				<div class="book-meta-line">
+					<span><strong>{t('library.author')}:</strong> {book.creator}</span>
+					<span class="book-sep">·</span>
+					<span><strong>{t('library.year')}:</strong> {book.releaseYear}</span>
+					<span class="book-sep">·</span>
+					<span class={`book-status-badge ${book.status}`}>{statusLabel}</span>
+				</div>
+				{book.genres.length > 0 && (
+					<div class="book-genres">
+						{book.genres.map((genre) => (
+							<span class="book-genre-tag">{genre}</span>
+						))}
+					</div>
+				)}
+				{book.externalUrl && (
+					<div class="book-actions">
+						<a
+							href={book.externalUrl}
+							target="_blank"
+							rel="noopener noreferrer"
+							class="book-external-link"
+						>
+							{t('library.findOnAmazon')} ↗
+						</a>
+					</div>
+				)}
+			</div>
+		</div>
+	)}
+
+	<Content />
+</BlogPostLayout>
+
+<style>
+	.book-context-card {
+		display: flex;
+		gap: 20px;
+		align-items: flex-start;
+		padding: 18px 20px;
+		margin: 0 0 28px 0;
+		background-color: var(--card-bg, rgba(0, 0, 0, 0.03));
+		border: 1px solid var(--border-color, rgba(0, 0, 0, 0.12));
+		border-radius: 8px;
+	}
+
+	.book-cover-wrap {
+		flex-shrink: 0;
+		width: 88px;
+		border-radius: 4px;
+		overflow: hidden;
+		border: 1px solid rgba(0, 0, 0, 0.15);
+		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+		background-color: #eae8e1;
+	}
+
+	.book-cover-img {
+		display: block;
+		width: 100%;
+		height: auto;
+	}
+
+	.book-meta-body {
+		flex: 1;
+		min-width: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 8px;
+	}
+
+	.book-kicker {
+		margin: 0;
+		font-family: var(--font-mono);
+		font-size: 11px;
+		text-transform: uppercase;
+		letter-spacing: 0.8px;
+		color: var(--text-muted, rgba(0, 0, 0, 0.6));
+	}
+
+	.book-canonical-title {
+		margin: 0;
+		font-family: var(--font-serif);
+		font-size: 19px;
+		font-weight: 500;
+		line-height: 1.3;
+		color: var(--text-color);
+	}
+
+	.book-meta-line {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 6px 8px;
+		font-family: var(--font-mono);
+		font-size: 12px;
+		color: var(--text-muted, rgba(0, 0, 0, 0.72));
+	}
+
+	.book-meta-line strong {
+		color: var(--text-color);
+		font-weight: 600;
+	}
+
+	.book-sep {
+		opacity: 0.4;
+	}
+
+	.book-status-badge {
+		display: inline-flex;
+		align-items: center;
+		padding: 2px 7px;
+		border-radius: 4px;
+		font-size: 11px;
+		font-weight: 500;
+		border: 1px solid rgba(0, 0, 0, 0.16);
+		background-color: rgba(255, 255, 255, 0.65);
+		color: var(--text-color);
+	}
+
+	.book-status-badge.reading {
+		border-color: rgba(180, 120, 20, 0.35);
+		background-color: rgba(245, 190, 65, 0.16);
+	}
+
+	.book-status-badge.completed {
+		border-color: rgba(45, 138, 78, 0.35);
+		background-color: rgba(45, 164, 78, 0.12);
+	}
+
+	.book-genres {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 6px;
+		margin-top: 2px;
+	}
+
+	.book-genre-tag {
+		font-family: var(--font-mono);
+		font-size: 11px;
+		padding: 2px 8px;
+		border-radius: 4px;
+		background-color: rgba(0, 0, 0, 0.045);
+		border: 1px solid rgba(0, 0, 0, 0.1);
+		color: var(--text-muted, rgba(0, 0, 0, 0.75));
+	}
+
+	.book-actions {
+		margin-top: 4px;
+	}
+
+	.book-external-link {
+		display: inline-flex;
+		align-items: center;
+		gap: 4px;
+		font-family: var(--font-mono);
+		font-size: 11.5px;
+		text-decoration: none;
+		color: var(--text-color);
+		border: 1px solid rgba(0, 0, 0, 0.2);
+		background-color: rgba(255, 255, 255, 0.6);
+		padding: 5px 11px;
+		border-radius: 4px;
+		transition: all 0.15s ease;
+	}
+
+	.book-external-link:hover {
+		border-color: var(--text-color);
+		background-color: rgba(0, 0, 0, 0.05);
+	}
+
+	@media (max-width: 520px) {
+		.book-context-card {
+			flex-direction: column;
+			align-items: flex-start;
+			gap: 14px;
+			padding: 16px;
+		}
+
+		.book-cover-wrap {
+			width: 80px;
+		}
+	}
+</style>

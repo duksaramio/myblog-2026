@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import StudyGuidePage from '../../components/StudyGuidePage.astro';
+import library from '../../data/library.json';
+
+export async function getStaticPaths() {
+	const guides = await getCollection('study_guides');
+	const libraryMap = new Map(library.map((item) => [item.id, item]));
+
+	return guides.map((guide) => {
+		const slug = guide.data.bookId || guide.id;
+		return {
+			params: { slug },
+			props: { guide, book: libraryMap.get(slug) },
+		};
+	});
+}
+
+const { guide, book } = Astro.props;
+---
+
+<StudyGuidePage guide={guide} book={book} locale="en" />

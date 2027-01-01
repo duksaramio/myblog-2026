@@ -44,7 +44,33 @@ For each URL, research the item using web search and/or HTTP fetch to determine 
   - User specified `reading` or `watching` → use that status with `watchDate: "<YYYY-MM-DD>"` and `rating: <user rating or 0>`.
   - Bare URL(s) with no status or rating → default books to `"plan-to-read"` and movies/TV to `"plan-to-watch"`, with `rating: 0`, `review: ""`, and `watchDate: ""`. Note the applied default status in the final summary so the user can adjust it if needed.
 
-## 4. Update `src/data/library.json` & Validate
+## 4. Generate Trilingual Study Guide (Mandatory for `status: "reading"` Books)
+Every book in `src/data/library.json` with `status: "reading"` **must** have a dedicated trilingual study guide served at `/library/<id>`, `/ko/library/<id>`, and `/zh/library/<id>`:
+- English: `src/content/study_guides/<id>.md`
+- Korean: `src/content/study_guides_ko/<id>.md`
+- Chinese: `src/content/study_guides_zh/<id>.md`
+
+If a newly added or updated book is set to `status: "reading"` and any of those three files is missing, create them immediately:
+1. Research the book's real publisher description, actual Table of Contents / part & chapter structure, and core ideas via web search (never fabricate chapter titles; note if only thematic sections are verified).
+2. Use exact YAML frontmatter (double-quoted `title` and `description`):
+   ```yaml
+   ---
+   bookId: "<id>"
+   title: "<Book Short Title> — Study Guide" # KO: "— 스터디 가이드", ZH: "— 学习指南"
+   description: "<1-2 sentence summary>"
+   updatedDate: <YYYY-MM-DD>
+   lang: "en" # or "ko" / "zh"
+   ---
+   ```
+3. Follow the 5-section Structured Reading Companion format across EN, fluent KO, and fluent ZH:
+   - `## 1. The Big Picture`
+   - `## 2. Chapter & Part Map` (native GFM Markdown table: `| Section / Chapters | Core Focus | Key Takeaway |`, one row per logical unit)
+   - `## 3. Key Concepts & Mental Models` (5–8 core ideas; include a Mermaid v11 `flowchart` concept map or `$$ ... $$` equations where helpful)
+   - `## 4. Critical Questions & Self-Test Prompts` (5–7 active-recall and critical-thinking questions)
+   - `## 5. Practical Takeaways & Reading Strategy` (actionable reading plan + 2–3 complementary works)
+4. Strictly follow repository formatting invariants: no AI-generated images, native Unicode for inline symbols/units, native GFM Markdown tables (no ASCII box-drawing), escaped `\|` inside table cells, and Mermaid v11 double-quoted labels (`A["..."]`) with explicit subgraph IDs (`subgraph SG1["..."]`).
+
+## 5. Update `src/data/library.json` & Validate
 - Keep the exact 13-field object schema on every record with 2-space indentation:
   `id`, `title`, `type`, `status`, `releaseYear`, `creator`, `rating`, `review`, `watchDate`, `genres`, `backdropColor`, `externalUrl`, `coverUrl`.
 - Verify every newly added or changed `coverUrl` returns a real image:
@@ -52,10 +78,10 @@ For each URL, research the item using web search and/or HTTP fetch to determine 
   curl -sI -L --max-time 10 "<COVER_URL>" | grep -iE '^(http/|content-type:|content-length:)'
   ```
   (Confirm final HTTP `200`, `image/*` content-type, and `content-length` > 1000 bytes; if `content-length` is omitted, download and check actual byte count.)
-- Validate the full JSON file before building:
+- Validate the full JSON file and ensure every `status: "reading"` book has all 3 study guide files before building:
   ```bash
-  python3 -c '
-  import json, collections
+  python3 - <<'EOF'
+  import json, collections, pathlib
   with open("src/data/library.json") as f:
       data = json.load(f)
   required = {"id","title","type","status","releaseYear","creator","rating","review","watchDate","genres","backdropColor","externalUrl","coverUrl"}
@@ -64,24 +90,37 @@ For each URL, research the item using web search and/or HTTP fetch to determine 
   ids = [d["id"] for d in data]
   dups = [k for k, v in collections.Counter(ids).items() if v > 1]
   assert not dups, f"Duplicate IDs: {dups}"
+  guide_dirs = [
+      pathlib.Path("src/content/study_guides"),
+      pathlib.Path("src/content/study_guides_ko"),
+      pathlib.Path("src/content/study_guides_zh"),
+  ]
+  missing_guides = []
   for d in data:
-      assert set(d.keys()) == required, f"Bad keys on {d.get(\"id\")}: {set(d.keys()) ^ required}"
-      assert d["type"] in valid_types, f"Bad type on {d[\"id\"]}: {d[\"type\"]}"
-      assert d["status"] in valid_statuses, f"Bad status on {d[\"id\"]}: {d[\"status\"]}"
-      assert isinstance(d["releaseYear"], int), f"Non-int releaseYear on {d[\"id\"]}"
-      assert "openlibrary.org/b/isbn/B0" not in d["coverUrl"], f"ASIN OpenLibrary URL on {d[\"id\"]}"
-  print(f"library.json OK: {len(data)} items")
-  '
+      did = d.get("id")
+      assert set(d.keys()) == required, f"Bad keys on {did}: {set(d.keys()) ^ required}"
+      assert d["type"] in valid_types, f"Bad type on {did}: {d['type']}"
+      assert d["status"] in valid_statuses, f"Bad status on {did}: {d['status']}"
+      assert isinstance(d["releaseYear"], int), f"Non-int releaseYear on {did}"
+      assert "openlibrary.org/b/isbn/B0" not in d["coverUrl"], f"ASIN OpenLibrary URL on {did}"
+      if d["type"] == "book" and d["status"] == "reading":
+          for gdir in guide_dirs:
+              gp = gdir / f"{did}.md"
+              if not gp.exists() or gp.stat().st_size == 0:
+                  missing_guides.append(str(gp))
+  assert not missing_guides, f"Missing study guides for reading books: {missing_guides}"
+  print(f"library.json OK: {len(data)} items (all reading books have EN/KO/ZH study guides)")
+  EOF
   ```
 
-## 5. Build, Commit, and Push
+## 6. Build, Commit, and Push
 1. Run `npm run build` and confirm exit code `0`.
-2. Stage **only** `src/data/library.json`:
+2. Stage `src/data/library.json` plus any created/updated `src/content/study_guides*/<id>.md` files:
    ```bash
-   git add src/data/library.json
+   git add src/data/library.json src/content/study_guides src/content/study_guides_ko src/content/study_guides_zh
    git commit -m "Add <title(s)> to library"
    git push origin main
    ```
    (Use `"Update library: <title(s)>"` when modifying existing entries.)
 3. Do **not** run `npm run deploy` unless the user explicitly requests a deploy.
-4. Report a concise summary listing each added/updated item (title, type, status, year, creator, rating, cover status), the build result, and the commit hash.
+4. Report a concise summary listing each added/updated item (title, type, status, year, creator, rating, cover status, and study guide URL if `reading`), the build result, and the commit hash.

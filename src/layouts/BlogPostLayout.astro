@@ -179,6 +179,8 @@ const formattedDate = formatDate(pubDate, currentLocale);
 
 			<hr class="post-divider" />
 
+			<slot name="header-extra" />
+
 			{isAiGenerated && (
 				<aside class="ai-disclosure-box" aria-label={t('post.aiNoticeTitle')}>
 					<div class="ai-disclosure-header">
