@@ -1662,5 +1662,24 @@
     "backdropColor": "linear-gradient(135deg, #1a1a2e 0%, #2d1b4e 50%, #0c0c0c 100%)",
     "externalUrl": "https://www.amazon.com/dp/1250496187",
     "coverUrl": "https://mpd-biblio-covers.imgix.net/9780374618759.jpg"
+  },
+  {
+    "id": "evals-for-ai-engineers",
+    "title": "Evals for AI Engineers: Systematically Measuring and Improving AI Applications",
+    "type": "book",
+    "status": "reading",
+    "releaseYear": 2026,
+    "creator": "Shreya Shankar & Hamel Husain",
+    "rating": 0,
+    "review": "",
+    "watchDate": "2027-01-01",
+    "genres": [
+      "AI",
+      "Machine Learning",
+      "Programming"
+    ],
+    "backdropColor": "linear-gradient(135deg, #8d6342 0%, #523824 50%, #24180f 100%)",
+    "externalUrl": "https://www.amazon.com/dp/B0GTYQTYDP",
+    "coverUrl": "https://covers.oreillystatic.com/images/9798341660724/lrg.jpg"
   }
 ]
